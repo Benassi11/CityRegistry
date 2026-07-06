@@ -1,0 +1,17 @@
+# Build outputs
+artifacts/
+bin/
+obj/
+
+# IDE
+*.user
+.vs/
+
+# Local database
+*.db
+*.db-shm
+*.db-wal
+
+# Test results / coverage
+TestResults/
+*.coverage
